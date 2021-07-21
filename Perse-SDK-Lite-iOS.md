@@ -1,4 +1,4 @@
 Welcome to the perse-sdk-lite-ios wiki!
 
-<img src="../../blob/master/perseLite.gif" width="300" />
+<img src="https://raw.githubusercontent.com/cyberlabsai/perse-sdk-ios/main/logo_cyberlabs.png" width="300">
 
