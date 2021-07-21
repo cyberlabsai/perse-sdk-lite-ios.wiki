@@ -1,7 +1,3 @@
-# Perse SDK Lite iOS
-From [CyberLabs.AI](https://cyberlabs.ai/).  
-_Ready to go biometric verification for the internet._
-
 The Perse CocoaPods SDK Lite:
 * Top notch facial detection model;
 * Anti-spoofing;
