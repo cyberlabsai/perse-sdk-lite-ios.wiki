@@ -7,7 +7,7 @@ The Perse CocoaPods SDK Lite:
 * Compare the similarity between two faces;
 * Doesn't store any photos;
 
-This SDK provides abstracts the communication with the Perse's API endpoints and also convert the response from json to a pre-defined [responses](https://github.com/cyberlabsai/perse-sdk-lite-ios/wiki/4.-API#response).
+This SDK provides abstracts the communication with the Perse's API endpoints and also convert the response from json to a pre-defined [responses](https://github.com/cyberlabsai/perse-sdk-lite-ios/wiki/4.-API#responses).
 
 > #### Want to test the endpoints?
 > You can test our endpoints using this [Swagger UI Playground](https://api.getperse.com/swagger/).
